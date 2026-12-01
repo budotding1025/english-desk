@@ -2353,6 +2353,76 @@ window.ENGLISH_DESK_DATA = {
             answer: "a",
             tip: "turns into",
           },
+          {
+            lesson: 0,
+            role: "adultFemale",
+            paper: true,
+            speak:
+              "Mum, what is nature? Almost everything is nature—plants, animals, air and the sun. Oh, I see. It's all around us.",
+            choices: [
+              { id: "a", text: "Only plants." },
+              { id: "b", text: "Almost everything is nature." },
+              { id: "c", text: "Just animals." },
+            ],
+            answer: "b",
+            tip: "试卷三·自然是什么",
+          },
+          {
+            lesson: 0,
+            role: "girlChild",
+            paper: true,
+            speak:
+              "I'm on my uncle's farm. It's so much fun. What do you do there every day? I milk the cows, collect eggs, feed the pigs and eat fruit. Sounds great!",
+            choices: [
+              { id: "a", text: "Feed the sheep." },
+              { id: "b", text: "Go fishing." },
+              { id: "c", text: "Eat fruit." },
+            ],
+            answer: "c",
+            tip: "试卷三·农场每天做什么",
+          },
+          {
+            lesson: 0,
+            role: "adultFemale",
+            paper: true,
+            speak:
+              "It's so cold today. Look! There's ice on the window. Why does the water in the air turn into ice? When the water in the air meets the cold glass, it turns into ice. Oh, I understand.",
+            choices: [
+              { id: "a", text: "Because the room is warm." },
+              { id: "b", text: "Because the water is cold." },
+              { id: "c", text: "Because the water in the air meets the cold glass." },
+            ],
+            answer: "c",
+            tip: "试卷三·窗上结冰原因",
+          },
+          {
+            lesson: 0,
+            role: "boyChild",
+            paper: true,
+            speak:
+              "Dad, where do we start this trip? We start this trip from Xishuangbanna, Yunnan. Wow, I'm so excited!",
+            choices: [
+              { id: "a", text: "Yuxi." },
+              { id: "b", text: "Xishuangbanna." },
+              { id: "c", text: "Kunming." },
+            ],
+            answer: "b",
+            tip: "试卷三·旅行从哪开始",
+          },
+          {
+            lesson: 0,
+            role: "adultFemale",
+            paper: true,
+            speak:
+              "Let's make a magic windmill. Good idea! What do we need? We need two cards, some colour pencils and a straw. OK, let's get prepared.",
+            choices: [
+              { id: "a", text: "Two cards, a pencil and a straw." },
+              { id: "b", text: "Two cards, some colour pencils and a straw." },
+              { id: "c", text: "One card, some colour pencils and a stick." },
+            ],
+            answer: "b",
+            tip: "试卷三·魔法风车材料",
+          },
         ],
         challenge: {
           judge: [
@@ -2379,6 +2449,30 @@ window.ENGLISH_DESK_DATA = {
             tip: "挑战：without + because",
           },
           ],
+        },
+        pictureSentences: [
+          "I see flowers around me. They are so beautiful.",
+          "I milk the cows on the farm every day. It's interesting.",
+          "Look! There is ice on the window. It's really cold.",
+          "The elephants walk into the forest. They are huge.",
+          "Plants can't live without water.",
+          "I like to look at the stars at night. They shine brightly.",
+          "It's 10 degrees below zero. It's very cold.",
+          "It doesn't rain in winter. Because it's cold and the water becomes snow.",
+          "Almost everything is nature—air, trees, lakes, animals... It's all around us.",
+          "The sun has come out. Snow turns into water.",
+        ],
+        orderDialogues: [
+          "Mike, what is nature? Let's find out on the Internet. Almost everything is nature—plants, animals, and the sun. I see. Nature is all around us.",
+          'Listen! "Ba..." Can you hear that? Yes. It\'s the sheep. They\'re calling you to feed them. I\'m coming.',
+          "Look! It's snowing outside. I love snow. Me, too. Let's go out and have fun.",
+          "Junjun has a high fever! Oh, it's too bad. Let's put an ice bag on his head. It will help cool his body.",
+          "Where do we go, Dad? The world is so big. Let's start this trip from Xishuangbanna, Yunnan. I'm excited about everything on the way.",
+        ],
+        passage: {
+          role: "adultFemale",
+          speak:
+            "Water is very important for everything. And it has different forms in the world. Water vapour, rain, snow and ice, they are all different forms of water. When it's warm and hot, snow and ice can turn into water. Water can become water vapour. When it's cool and cold, water vapour becomes rain, and water can turn into ice. That's why it doesn't snow in summer or it doesn't rain in winter.",
         },
       },
       questions: [

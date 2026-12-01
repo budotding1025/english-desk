@@ -643,7 +643,7 @@
           else if (state.lessonMode === "minimal") alert("易混音小站还在准备，先去上一课吧。");
           else if (state.lessonMode === "listenDrill") alert("本单元暂无听力长句，先去上一课吧。");
           else if (state.lessonMode === "paperListen")
-            alert("本单元暂无校内卷听力材料（目前 U1–U5 已配套）。请换一个单元再试。");
+            alert("本单元暂无校内卷听力材料（目前 U1–U6 已配套）。请换一个单元再试。");
           else if (state.lessonMode === "miniExam") alert("本单元暂时组不出练习，先换一单元或去上课吧。");
           else if (state.lessonMode === "preview") alert("这一课的预习还在准备，先去「复习」上课吧。");
           else if (state.lessonMode === "reviewWrite") alert("这一课的词句默写还在准备，先去「复习」上课吧。");
@@ -713,6 +713,12 @@
             practice: "./exams/U5_Unit5_Practice.pdf",
             answers: "./exams/U5_Unit5_Practice_Answers.pdf",
             scan: "./exams/U5_Unit5_Practice_Scan.pdf",
+            listen: true,
+          },
+          u6: {
+            practice: "./exams/U6_Unit6_Practice.pdf",
+            answers: "./exams/U6_Unit6_Practice_Answers.pdf",
+            scan: "./exams/U6_Unit6_Practice_Scan.pdf",
             listen: true,
           },
         };

@@ -19,7 +19,10 @@
 | `U5_Unit5_Practice.pdf` / `U5_第五单元练习.pdf` | U5 排版版（嵌原卷附图）· 可打印 |
 | `U5_Unit5_Practice_Answers.pdf` / `U5_第五单元练习_答案.pdf` | U5 参考答案（完整听力原文 + 全题） |
 | `U5_Unit5_Practice_Scan.pdf` / `U5_第五单元练习_原卷扫描.pdf` | U5 原卷照片单页 |
-| `source/u1-*` `u2-*` `u3-*` `u4-*` `u5-*` | 原卷扫描 / 裁切 |
+| `U6_Unit6_Practice.pdf` / `U6_第六单元练习.pdf` | U6 排版版（嵌原卷附图）· 可打印 |
+| `U6_Unit6_Practice_Answers.pdf` / `U6_第六单元练习_答案.pdf` | U6 参考答案（完整听力原文 + 全题） |
+| `U6_Unit6_Practice_Scan.pdf` / `U6_第六单元练习_原卷扫描.pdf` | U6 原卷截图单页 |
+| `source/u1-*` `u2-*` `u3-*` `u4-*` `u5-*` `u6-*` | 原卷扫描 / 裁切 |
 | `papers/figures/hd/` | U1/U2 高清重绘图 |
 | `listening/` | 官方听力材料 U1–U8 |
 
@@ -32,6 +35,7 @@
 | U3 | ✅ 排版+附图 / 扫描 | ✅ 原文+全题 | ✅ | ✅ |
 | U4 | ✅ 排版+裁切 / 扫描 | ✅ 原文+全题 | ✅ | ✅ |
 | U5 | ✅ 排版+附图 / 扫描 | ✅ 原文+全题 | ✅ | ✅（四年级偏慢语速） |
+| U6 | ✅ 排版+附图 / 扫描 | ✅ 原文+全题 | ✅ | ✅（四年级偏慢语速） |
 
 ## 听力材料对应
 
@@ -42,6 +46,7 @@
 | U3 一～五 | `listening` 第三单元一～五 |
 | U4 一～五 | `listening` 第四单元一～五 |
 | U5 一～四 | `listening` 第五单元一～四 |
+| U6 一～四 | `listening` 第六单元一～四 |
 
 ## 重新生成
 
@@ -49,12 +54,14 @@
 - U3：`python exams/build_u3_paper.py`
 - U4：`python exams/build_u4_paper.py`
 - U5：`python exams/build_u5_paper.py`
+- U6：`python exams/build_u6_paper.py`
 - U5 听力（四年级语速）：`python exams/_gen_u5_listening_audio.py`
+- U6 听力（四年级语速）：`python exams/_gen_u6_listening_audio.py`
 - 听力音频（U1–U4）：`python _gen_listening_audio.py`
 
 ## 配套音频
 
-Records → **试卷听力（配套音频）**（设置里选 Unit 1–5）。  
+Path 各单元 → **试卷听力**（U1–U6）。  
 答案 PDF 含完整 **Listening script** 与全部题目答案。  
 
 ## 排版约定（以后新卷照此）

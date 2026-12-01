@@ -48,7 +48,16 @@
 - 笔试：五 Food A C F H / Tableware D G I K / Flavour B E J L；六 1H 2E 3C 4D 5B 6A 7G 8F；七 1B 2C 3D 4A 5E；八 1C 2A 3B 4E 5D；九·一 cabbages/potatoes / orange juice / fish / meatballs/jiaozi
 - 配套音频：四年级偏慢语速（`exams/_gen_u5_listening_audio.py`）
 
+### U6 试卷（2026-12 入库）
+- 原卷：`Unit test/U6-1.png` `U6-2.png` → `source/u6-*.png` + `crops/u6/`
+- 成稿：`U6_Unit6_Practice.pdf` / `U6_Unit6_Practice_Scan.pdf`
+- 答案：`U6_Unit6_Practice_Answers.pdf`（完整 Listening script + 全题）
+- 排版：页脚极窄；原卷八短文跨页 → 成稿整段放第 4 页（六/七在第 3 页）
+- 听力一：1T 2F 3F 4T 5T 6F 7F 8T 9T 10T；二图序 B D C A E；三：1B 2C 3C 4B 5B；四：rain/snow/ice/warm and hot/turn into/cool and cold
+- 笔试：五 1F 2T 3T 4F 5F 6T 7F 8T；六 1C 2E 3A 4D 5B；七 1B 2D 3E 4C 5A；八·一 DABC · 二 1T 2F 3T 4T；九 hot·Water vapour / cold·Water / nature·air·animals / see·smell·feel·hear
+- 配套音频：`exams/_gen_u6_listening_audio.py`；Path 已挂试卷下载/听力/答案
+
 ## 听力答案（据材料原文，不变）
 
-- U1–U5：详见各单元答案 PDF；Path 各单元课文后可下答案；试卷听力 U1–U5 已配套音频  
+- U1–U6：详见各单元答案 PDF；Path 各单元课文后可下答案；试卷听力 U1–U6 已配套音频  
 
